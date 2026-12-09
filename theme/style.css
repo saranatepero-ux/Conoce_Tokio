@@ -1,0 +1,106 @@
+/* TOKIO NOCTURNO — eXeLearning 4.0.6 */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@500;600;700&display=swap');
+
+:root {
+  --tn-night: #101629;
+  --tn-night-2: #18243d;
+  --tn-indigo: #263d68;
+  --tn-cyan: #62dbe8;
+  --tn-pink: #f06ca8;
+  --tn-red: #d94b43;
+  --tn-paper: #f5f0e5;
+  --tn-ink: #20283a;
+  --tn-muted: #647086;
+  --tn-line: #d8d2c5;
+  --tn-shadow: 0 10px 28px rgba(13, 24, 46, .10);
+}
+.exe-content {
+  color: var(--tn-ink);
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  font-size: 1.02rem;
+  line-height: 1.72;
+  background: var(--tn-paper);
+  --exe-icon-color: var(--tn-cyan);
+  --exe-icon-picker-color: #287c91;
+}
+.exe-content a { color: #087f9b; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.exe-content a:hover { color: #bd3f78; }
+.exe-content h1, .exe-content h2, .exe-content h3, .exe-content h4 {
+  font-family: 'Noto Serif JP', Georgia, serif;
+  color: var(--tn-night);
+  line-height: 1.25;
+}
+.exe-content h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  letter-spacing: -.035em;
+  border-bottom: 4px solid var(--tn-red);
+  padding: 0 0 .45em;
+  position: relative;
+}
+.exe-content h1:after {
+  content: "東京 · TOKYO";
+  display: block; margin-top: .55rem;
+  color: #168da2; font: 700 .72rem 'DM Sans', sans-serif;
+  letter-spacing: .22em;
+}
+.exe-content h2 {
+  margin-top: 1.8em; padding: .35em .65em;
+  border-left: 5px solid var(--tn-pink);
+  background: linear-gradient(90deg, rgba(240,108,168,.12), transparent 78%);
+}
+.exe-content h3 { color: #244b70; }
+.exe-content p, .exe-content li { max-width: 78ch; }
+.exe-content blockquote {
+  margin: 1.4em 0; padding: 1em 1.3em;
+  border-left: 4px solid var(--tn-cyan);
+  background: #e8f2ef; color: #29394b;
+  border-radius: 0 12px 12px 0;
+}
+.exe-content hr { border: 0; border-top: 1px solid var(--tn-line); margin: 2em 0; }
+.exe-content img { border-radius: 10px; max-width: 100%; height: auto; }
+.exe-content table { border-collapse: separate; border-spacing: 0; width: 100%; overflow: hidden; border-radius: 12px; box-shadow: var(--tn-shadow); }
+.exe-content th { background: var(--tn-night-2); color: #fff; padding: .8em; text-align: left; }
+.exe-content td { background: #fffdf8; padding: .7em .8em; border-bottom: 1px solid var(--tn-line); }
+.exe-content tr:nth-child(even) td { background: #eee9df; }
+.exe-content code { background: #e5e9ef; color: #a42f69; padding: .12em .35em; border-radius: 5px; }
+.exe-content pre { background: var(--tn-night); color: #e7f4f4; padding: 1.1em; border-radius: 12px; overflow-x: auto; }
+.exe-content .box {
+  margin: 1.5em 0; border: 1px solid var(--tn-line);
+  border-radius: 14px; overflow: hidden;
+  background: #fffdf8; box-shadow: var(--tn-shadow);
+}
+.exe-content .box-head {
+  background: linear-gradient(105deg, var(--tn-night), #253c63 72%, #285c70);
+  color: #fff; padding: .9em 1.1em;
+  border-bottom: 2px solid var(--tn-cyan);
+}
+.exe-content .box-head .box-title { color: #fff; font-family: 'DM Sans', sans-serif; font-weight: 800; letter-spacing: .01em; }
+.exe-content .box-head .box-icon { color: var(--tn-cyan); }
+.exe-content .box-content { padding: 1.1em 1.25em; }
+.exe-content .box a { color: #087f9b; }
+.exe-content .box.alert .box-head, .exe-content .box.box-alert .box-head { background: linear-gradient(100deg, #792e3f, #b44b50); border-color: #ff9a87; }
+.exe-content .box.emphasis .box-head, .exe-content .box.box-emphasis .box-head { background: linear-gradient(100deg, #174d60, #287f91); }
+.exe-content .iDevice_content { padding: .4em 0; }
+.exe-content .exe-fx .fx-accordion-title,
+.exe-content .exe-fx .fx-tab {
+  background: var(--tn-night-2); color: white; border-radius: 8px;
+}
+.exe-content button, .exe-content input[type="button"], .exe-content input[type="submit"] {
+  background: var(--tn-red); color: white; border: 0; border-radius: 999px;
+  padding: .65em 1.15em; font-weight: 700; cursor: pointer;
+}
+.exe-content button:hover, .exe-content input[type="button"]:hover { background: #ad3540; }
+.exe-content :focus-visible { outline: 3px solid var(--tn-pink); outline-offset: 3px; }
+.exe-content .exe-text-activity, .exe-content .activity { border-radius: 12px; }
+@media (max-width: 700px) {
+  .exe-content { font-size: .98rem; }
+  .exe-content h1 { font-size: 2rem; }
+  .exe-content .box-content { padding: .85em; }
+}
+@media print {
+  .exe-content { background: #fff; color: #111; }
+  .exe-content h1, .exe-content h2, .exe-content h3 { color: #111; }
+  .exe-content .box-head { background: #e8edf2 !important; color: #111 !important; border-bottom: 1px solid #555; }
+  .exe-content .box-head .box-title { color: #111 !important; }
+  .exe-content a { color: #111; text-decoration: underline; }
+}
